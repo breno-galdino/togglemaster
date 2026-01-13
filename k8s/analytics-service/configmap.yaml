@@ -1,0 +1,9 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: analytics-config
+  namespace: togglemaster
+data:
+  AWS_DYNAMODB_TABLE: analytics-events
+  AWS_SQS_URL: https://sqs.us-east-1.amazonaws.com/637423628239/analytics-events-queue
+  AWS_REGION: us-east-1

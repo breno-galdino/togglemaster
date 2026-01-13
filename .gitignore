@@ -1,0 +1,33 @@
+# Binários Go
+*.exe
+*.out
+*.bin
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Node / Frontend (se existir)
+node_modules/
+
+# Env e Secrets
+.env
+.env.*
+*.env
+
+# Kubernetes secrets locais
+*kubeconfig*
+*.pem
+*.key
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
